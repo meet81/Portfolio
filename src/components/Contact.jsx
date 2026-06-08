@@ -32,7 +32,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 px-6 relative">
+    <section id="contact" className="py-16 sm:py-24 px-4 sm:px-6 relative">
       {/* Background glow */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-cyan-400/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -40,13 +40,13 @@ const Contact = () => {
         {/* Section header */}
         <div data-aos="fade-up" className="text-center mb-16">
           <p className="text-accent-400 font-mono text-sm tracking-widest uppercase mb-3">Let&apos;s connect</p>
-          <h2 className="text-4xl sm:text-5xl font-bold gradient-text inline-block">Get in Touch</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold gradient-text inline-block">Get in Touch</h2>
           <p className="text-gray-400 mt-4 max-w-lg mx-auto">
             Have a project in mind or just want to say hello? I&apos;d love to hear from you.
           </p>
           <a
             href="mailto:meetpatel1876@gmail.com"
-            className="inline-flex items-center gap-2 mt-4 text-accent-400 hover:text-white transition-colors font-medium"
+            className="inline-flex items-center gap-2 mt-4 text-accent-400 hover:text-white transition-colors font-medium text-sm sm:text-base break-all"
           >
 
           </a>

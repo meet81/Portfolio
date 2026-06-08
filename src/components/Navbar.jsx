@@ -107,6 +107,7 @@ const Navbar = () => {
         className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out ${
           isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         }`}
+        style={{ background: 'rgba(3, 0, 20, 0.95)', backdropFilter: 'blur(24px)' }}
       >
         <ul className="px-6 pb-6 pt-2 flex flex-col gap-1">
           {navLinks.map(({ label, href }) => (

@@ -42,7 +42,7 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-24 px-6 relative">
+    <section id="projects" className="py-16 sm:py-24 px-4 sm:px-6 relative">
       {/* Background glow */}
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-violet-500/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -50,7 +50,7 @@ const Projects = () => {
         {/* Section header */}
         <div data-aos="fade-up" className="text-center mb-16">
           <p className="text-accent-400 font-mono text-sm tracking-widest uppercase mb-3">What I&apos;ve built</p>
-          <h2 className="text-4xl sm:text-5xl font-bold gradient-text inline-block">Projects</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold gradient-text inline-block">Projects</h2>
         </div>
 
         {/* Project grid */}
@@ -60,7 +60,7 @@ const Projects = () => {
               key={title}
               data-aos="fade-up"
               data-aos-delay={i * 100}
-              className="glass rounded-2xl p-8 group hover:bg-white/5 transition-all duration-500 gradient-border flex flex-col"
+              className="glass rounded-2xl p-5 sm:p-8 group hover:bg-white/5 transition-all duration-500 gradient-border flex flex-col"
             >
               {/* Top row — title + links */}
               <div className="flex items-start justify-between mb-4">

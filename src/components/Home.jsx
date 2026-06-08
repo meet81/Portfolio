@@ -30,7 +30,7 @@ const Home = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-0"
     >
       {/* Animated background blobs */}
       <div className="absolute inset-0 -z-10">
@@ -45,7 +45,7 @@ const Home = () => {
         />
       </div>
 
-      <div className="max-w-6xl mx-auto px-6 flex flex-col-reverse md:flex-row items-center gap-12 md:gap-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col-reverse md:flex-row items-center gap-8 md:gap-16">
         {/* Left — Text content */}
         <div className="flex-1 text-center md:text-left">
           {/* Greeting badge */}
@@ -58,13 +58,13 @@ const Home = () => {
           </div>
 
           {/* Heading */}
-          <h1 data-aos="fade-up" data-aos-delay="100" className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+          <h1 data-aos="fade-up" data-aos-delay="100" className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-4 sm:mb-6">
             Hi, I&apos;m{' '}
             <span className="gradient-text">Meet</span>
           </h1>
 
           {/* Typewriter role */}
-          <p data-aos="fade-up" data-aos-delay="200" className="text-xl sm:text-2xl text-gray-400 mb-10 h-9">
+          <p data-aos="fade-up" data-aos-delay="200" className="text-base sm:text-xl md:text-2xl text-gray-400 mb-8 sm:mb-10 min-h-[2rem] sm:min-h-[2.25rem]">
             I&apos;m a{' '}
             <span className="text-accent-400 font-semibold border-r-2 border-accent-400 pr-1" style={{ animation: 'typewriter-blink 1s step-end infinite' }}>
               {displayed}
@@ -72,10 +72,10 @@ const Home = () => {
           </p>
 
           {/* CTA Buttons */}
-          <div data-aos="fade-up" data-aos-delay="300" className="flex flex-wrap items-center justify-center md:justify-start gap-4">
+          <div data-aos="fade-up" data-aos-delay="300" className="flex flex-wrap items-center justify-center md:justify-start gap-3 sm:gap-4">
             <a
               href="#projects"
-              className="group relative px-8 py-3.5 rounded-xl font-semibold text-white overflow-hidden transition-transform duration-300 hover:scale-105"
+              className="group relative px-6 sm:px-8 py-3 sm:py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white overflow-hidden transition-transform duration-300 hover:scale-105"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-accent-500 to-violet-500 animate-gradient" />
               <span className="relative flex items-center gap-2">
@@ -88,7 +88,7 @@ const Home = () => {
 
             <a
               href="#contact"
-              className="px-8 py-3.5 rounded-xl font-semibold text-gray-300 glass hover:bg-white/10 transition-all duration-300 hover:scale-105 gradient-border"
+              className="px-6 sm:px-8 py-3 sm:py-3.5 rounded-xl font-semibold text-sm sm:text-base text-gray-300 glass hover:bg-white/10 transition-all duration-300 hover:scale-105 gradient-border"
             >
               Get in Touch
             </a>
@@ -101,7 +101,7 @@ const Home = () => {
           <div className="absolute inset-0 bg-gradient-to-tr from-accent-500 to-violet-500 rounded-full blur-[60px] opacity-20 animate-float" />
 
           {/* Gradient ring */}
-          <div className="relative w-56 h-56 sm:w-72 sm:h-72 rounded-full p-1 bg-gradient-to-tr from-accent-500 via-violet-500 to-cyan-400">
+          <div className="relative w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 rounded-full p-1 bg-gradient-to-tr from-accent-500 via-violet-500 to-cyan-400">
             <div className="w-full h-full rounded-full overflow-hidden bg-dark-900">
               <img
                 src="/meet-photo.jpg"

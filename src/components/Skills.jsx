@@ -13,7 +13,7 @@ const skills = [
 
 const Skills = () => {
   return (
-    <section id="skills" className="py-24 px-6 relative">
+    <section id="skills" className="py-16 sm:py-24 px-4 sm:px-6 relative">
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent-500/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -21,17 +21,17 @@ const Skills = () => {
         {/* Section header */}
         <div data-aos="fade-up" className="text-center mb-16">
           <p className="text-accent-400 font-mono text-sm tracking-widest uppercase mb-3">What I work with</p>
-          <h2 className="text-4xl sm:text-5xl font-bold gradient-text inline-block">Skills & Tools</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold gradient-text inline-block">Skills & Tools</h2>
         </div>
 
         {/* Skills grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {skills.map(({ name, level, icon }, i) => (
             <div
               key={name}
               data-aos="fade-up"
               data-aos-delay={i * 80}
-              className="glass rounded-2xl p-6 hover:bg-white/5 transition-all duration-500 group cursor-default"
+              className="glass rounded-2xl p-4 sm:p-6 hover:bg-white/5 transition-all duration-500 group cursor-default"
             >
               {/* Icon */}
               <div className="text-3xl mb-4 group-hover:scale-110 transition-transform duration-300">
